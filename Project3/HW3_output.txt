@@ -1,0 +1,388 @@
+The queue is empty
+The queue is empty
+
+Starts iterating q1...
+Queue size: 0
+Is empty? true
+Done iterating
+
+Starts iterating q1...
+Queue size: 1
+Is empty? false
+A: 1
+Done iterating
+
+Peek: A: 1
+Deque: A: 1
+
+Starts iterating q1...
+Queue size: 0
+Is empty? true
+Done iterating
+
+Starts iterating q2...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Is q1 == q3? false
+Is q2 == q3? false
+Is q1 == q4? false
+Is q2 == q4? false
+
+Starts iterating q3...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Starts iterating q1...
+Queue size: 2
+Is empty? false
+A: 15
+A: 2
+Done iterating
+
+Starts iterating q2...
+Queue size: 2
+Is empty? false
+A: 15
+A: 2
+Done iterating
+
+Starts iterating q3...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Starts iterating q4...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Starts iterating q1...
+Queue size: 3
+Is empty? false
+A: 15
+A: 2
+A: 3
+Done iterating
+
+Starts iterating q2...
+Queue size: 3
+Is empty? false
+A: 15
+A: 2
+A: 3
+Done iterating
+
+Starts iterating q3...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Starts iterating q4...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Starts iterating q1...
+Queue size: 3
+Is empty? false
+A: 15
+A: 2
+A: 3
+Done iterating
+
+Starts iterating q2...
+Queue size: 3
+Is empty? false
+A: 15
+A: 2
+A: 3
+Done iterating
+
+Starts iterating q3...
+Queue size: 3
+Is empty? false
+A: 1
+A: 2
+A: 4
+Done iterating
+
+Starts iterating q4...
+Queue size: 2
+Is empty? false
+A: 1
+A: 2
+Done iterating
+
+Starts iterating q1...
+Queue size: 3
+Is empty? false
+A: 15
+A: 2
+A: 3
+Done iterating
+
+Starts iterating q2...
+Queue size: 3
+Is empty? false
+A: 15
+A: 2
+A: 3
+Done iterating
+
+Starts iterating q3...
+Queue size: 3
+Is empty? false
+A: 1
+A: 2
+A: 4
+Done iterating
+
+Starts iterating q4...
+Queue size: 3
+Is empty? false
+A: 1
+A: 2
+A: 5
+Done iterating
+
+
+Testing of part A is over!
+
+
+list1: [(Software Engineering HW0, 20.10.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW2, 01.01.2023), (Software Engineering HW1, 08.12.2022)]
+list1: [(Software Engineering HW0, 20.10.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW2, 01.01.2023), (Software Engineering HW1, 08.12.2022)]
+list2: [(Software Engineering HW0, 20.10.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW2, 01.01.2023), (Software Engineering HW1, 08.12.2022)]
+Is list1 == list2? false
+Are lists list1 and list2 equal? true
+Are lists list2 and list1 equal? true
+Is list1.equals(null)? false
+list1: [(Software Engineering HW0, 20.10.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW2, 18.12.2022), (Software Engineering HW1, 08.12.2022)]
+list2: [(Software Engineering HW0, 20.10.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW2, 01.01.2023), (Software Engineering HW1, 08.12.2022)]
+
+Are lists list1 and list2 equal? false
+Are lists list2 and list1 equal? false
+Cannot add the task!
+Cannot add the task!
+Cannot add the task!
+task1: Software Engineering HW0, 20.10.2022
+clonedTask1: Software Engineering HW0, 20.10.2022
+Are lists 11 and clonedTask1 equal? true
+Are lists clonedTask1 and task1 equal? true
+Is task1 == clonedTask1? false
+Is task1.equals(null)? false
+
+Starts scanning...
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After initial scanning
+
+Starting scan number 1
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After scan number 1
+
+Starting scan number 2
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After scan number 2
+
+Starting scan number 3
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+After scan number 3
+
+Starting scan number 4
+After scan number 4
+
+Starting scan number 5
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+After scan number 5
+
+Starting scan number 6
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+After scan number 6
+
+Done scanning
+Are lists list1 and list3 equal? false
+list3: [(Software Engineering HW1, 08.12.2022)]
+Are lists list1 and list3 equal? false
+list3: [(Software Engineering HW1, 08.12.2022), (Software Engineering HW3, 12.01.2023)]
+Are lists list1 and list3 equal? false
+list3: [(Software Engineering HW1, 08.12.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW0, 20.10.2022)]
+Are lists list1 and list3 equal? false
+list3: [(Software Engineering HW1, 08.12.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW0, 20.10.2022), (Software Engineering HW2, 18.12.2022)]
+Are lists list1 and list3 equal? true
+
+list1: [(Software Engineering HW0, 20.10.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW2, 18.12.2022), (Software Engineering HW1, 08.12.2022)]
+list3: [(Software Engineering HW1, 08.12.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW0, 20.10.2022), (Software Engineering HW2, 18.12.2022)]
+Starts scanning...
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After initial scanning
+
+Starting scan number 1
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After scan number 1
+
+Starting scan number 2
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After scan number 2
+
+Starting scan number 3
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+After scan number 3
+
+Starting scan number 4
+After scan number 4
+
+Starting scan number 5
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+After scan number 5
+
+Starting scan number 6
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+After scan number 6
+
+Done scanning
+list3: [(Software Engineering HW1, 08.12.2022), (Software Engineering HW3, 12.01.2023), (Software Engineering HW0, 20.10.2022), (Software Engineering HW2, 18.12.2022), (Calculus 2 HW10, 25.10.2022)]
+Starts scanning...
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Calculus 2 HW10, 25.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+After initial scanning
+
+Starting scan number 1
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Calculus 2 HW10, 25.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After scan number 1
+
+Starting scan number 2
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Calculus 2 HW10, 25.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+Software Engineering HW3, 12.01.2023
+-----------------------------------
+After scan number 2
+
+Starting scan number 3
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Calculus 2 HW10, 25.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+After scan number 3
+
+Starting scan number 4
+After scan number 4
+
+Starting scan number 5
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Calculus 2 HW10, 25.10.2022
+-----------------------------------
+After scan number 5
+
+Starting scan number 6
+Software Engineering HW0, 20.10.2022
+-----------------------------------
+Calculus 2 HW10, 25.10.2022
+-----------------------------------
+Software Engineering HW1, 08.12.2022
+-----------------------------------
+Software Engineering HW2, 18.12.2022
+-----------------------------------
+After scan number 6
+
+Done scanning
+Number of element in set: 1
+
+Testing of part B is over!
